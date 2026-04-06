@@ -11,7 +11,7 @@ It is written for beginners and follows the exact order shown in the screenshots
 - IBM documents unstructured flows that support metadata import, document transformation, entity extraction, and embedding generation for downstream AI/search use cases.
 - The platform provides unstructured data curation and unstructured data integration flows as first-class project assets, which helps standardize implementation across teams.
 - IBM positions watsonx.data integration as a unified control plane supporting multiple integration styles, which reduces tool sprawl in enterprise data programs .
-- The documented model- and service-level prerequisites provide a governed baseline for production-oriented rollout and change control .
+- The documented model and service-level prerequisites provide a governed baseline for production-oriented rollout and change control .
 
 ### Why use watsonx.data OpenSearch
 
